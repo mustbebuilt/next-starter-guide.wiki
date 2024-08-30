@@ -29,8 +29,9 @@ When a production application is build with `npm run build` the application is '
 - Static Rendering
 - Dynamic Rendering
 - Streaming
-- > [!NOTE]
-  > With Next.js applications built with 'App Router' (the technique used throughout this tutorial) the rendering strategy is by default set for you.
+
+> [!NOTE]
+> With Next.js applications built with 'App Router' (the technique used throughout this tutorial) the rendering strategy is by default set for you.
 
 ### Static Rendering
 
