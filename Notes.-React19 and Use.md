@@ -54,11 +54,9 @@ Key changes:
 
 ✅ No manual state management needed; React re-renders when the promise resolves.
 
-Got it 👍 Here’s a **quick explanation of Suspense** in the context of **React / Next.js**:
-
 ---
 
-### 🔹 What is Suspense?
+### Suspense
 
 * **Suspense** is a React feature for handling **async operations in UI** (like data fetching or code splitting).
 * Instead of manually juggling `loading` state, you let React “suspend” rendering until the async resource (a Promise) is ready.
@@ -114,12 +112,8 @@ export default function Page() {
 
 ---
 
-✅ **In short:**
-
 * Suspense = declarative async UI handling.
 * In **React 19** → `use(fetchPromise)` makes data fetching suspend natively.
 * In **Next.js App Router** → Suspense + streaming let you progressively render parts of a page.
 
 ---
-
-Would you like me to also show the **difference between Suspense in Client vs Server Components** in Next.js? That’s where many people get tripped up.
