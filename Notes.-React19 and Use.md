@@ -1,6 +1,6 @@
 ### Working with `use` as an replacement for `useEffect` and `useState`
 
-With React 19 new `use` hook can be used to replace `useEffect` and `useState` for data fetching. The use hook lets you suspend on a `Promise` directly in a component, removing the need for manual effect/state management.
+With React 19 the `use` hook can be used to replace `useEffect` and `useState` for data fetching. The `use` hook lets you suspend on a `Promise` directly in a component, removing the need for manual effect/state management.
 
 ```JSX
 "use client";
@@ -50,7 +50,7 @@ Key changes:
 
 ✅ Replaced `useEffect` and `useState` with `use(fetchProducts()`).
 
-✅ Data fetching happens in `fetchProducts`, which use suspends on.
+✅ Data fetching happens in `fetchProducts`, which `use` suspends on.
 
 ✅ No manual state management needed; React re-renders when the promise resolves.
 
@@ -59,7 +59,7 @@ Key changes:
 ### Suspense
 
 * **Suspense** is a React feature for handling **async operations in UI** (like data fetching or code splitting).
-* Instead of manually juggling `loading` state, you let React “suspend” rendering until the async resource (a Promise) is ready.
+* Instead of manually juggling `loading` state, you let React “suspend” rendering until the `async` resource (a Promise) is ready.
 * While waiting, React shows a **fallback UI** (like a spinner or “Loading…”).
 
 ---
