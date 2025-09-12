@@ -48,11 +48,9 @@ export default ProductTable;
 
 Key changes:
 
-✅ Replaced `useEffect` and `useState` with `use(fetchProducts()`).
-
-✅ Data fetching happens in `fetchProducts`, which `use` suspends on.
-
-✅ No manual state management needed; React re-renders when the promise resolves.
+- You can replace `useEffect` and `useState` with `use(fetchProducts()`).
+- Data fetching happens in `fetchProducts`, which `use` suspends on.
+- No manual state management needed; React re-renders when the promise resolves.
 
 ---
 
@@ -64,7 +62,7 @@ Key changes:
 
 ---
 
-### 🔹 How it works in React
+### How it works in React
 
 ```jsx
 import React, { Suspense, use } from "react";
@@ -83,11 +81,11 @@ export default function Page() {
 }
 ```
 
-👉 `use()` suspends until the Promise resolves, and `<Suspense>` shows `fallback` in the meantime.
+The `use()` suspends until the Promise resolves, and `<Suspense>` shows `fallback` in the meantime.
 
 ---
 
-### 🔹 How it works in Next.js (App Router)
+### How it works in Next.js (App Router)
 
 * **Server Components**: In Next.js 13+ App Router, most data fetching is handled **on the server** with `async` components — so you often don’t even need `useEffect`.
 * **Suspense** is baked in — you can wrap sections of your UI with `<Suspense>` to stream partial results while waiting for data.
